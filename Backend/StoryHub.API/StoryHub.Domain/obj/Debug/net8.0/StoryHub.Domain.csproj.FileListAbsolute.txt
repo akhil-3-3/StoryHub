@@ -1,0 +1,12 @@
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\bin\Debug\net8.0\StoryHub.Domain.deps.json
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\bin\Debug\net8.0\StoryHub.Domain.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\bin\Debug\net8.0\StoryHub.Domain.pdb
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.AssemblyInfoInputs.cache
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.AssemblyInfo.cs
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\refint\StoryHub.Domain.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.pdb
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\ref\StoryHub.Domain.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Domain\obj\Debug\net8.0\StoryHub.Domain.sourcelink.json

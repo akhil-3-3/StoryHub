@@ -1,0 +1,16 @@
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\bin\Debug\net8.0\StoryHub.Application.deps.json
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\bin\Debug\net8.0\StoryHub.Application.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\bin\Debug\net8.0\StoryHub.Application.pdb
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\bin\Debug\net8.0\StoryHub.Domain.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\bin\Debug\net8.0\StoryHub.Domain.pdb
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.csproj.AssemblyReference.cache
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.AssemblyInfoInputs.cache
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.AssemblyInfo.cs
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.csproj.CoreCompileInputs.cache
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.4C995B29.Up2Date
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\refint\StoryHub.Application.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.pdb
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\ref\StoryHub.Application.dll
+C:\Users\Akhil\Documents\Writing platform-Project-main\StoryHub.API\StoryHub.Application\obj\Debug\net8.0\StoryHub.Application.sourcelink.json

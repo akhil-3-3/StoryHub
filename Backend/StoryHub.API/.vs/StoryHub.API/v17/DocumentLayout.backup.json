@@ -1,0 +1,970 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\connectionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\connectionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\connectionrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\connectionrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\messagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\messagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\imessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\connectionrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\connectionrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\connectionrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\connectionrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\iconnectionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\iconnectionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\iconnectionrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\iconnectionrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF567E4E-CEE9-4741-96AA-4A1067F81AE7}|StoryHub.Domain\\StoryHub.Domain.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.domain\\entities\\connectionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF567E4E-CEE9-4741-96AA-4A1067F81AE7}|StoryHub.Domain\\StoryHub.Domain.csproj|solutionrelative:storyhub.domain\\entities\\connectionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\connectionrequestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\connectionrequestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\feedrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\feedrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\feedpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\feedpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\feedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\feedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\ifeedrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\ifeedrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\feedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\feedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\writerpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\writerpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\directorpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\directorpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\directorpostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\directorpostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\idirectorpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\idirectorpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\directorpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\directorpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\directorpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\directorpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\createdirectorpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\createdirectorpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\producerpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\producerpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\producerpostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\producerpostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\producerpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\producerpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\iproducerpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\iproducerpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\producerpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\producerpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\createproducerpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\createproducerpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\writerpostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\writerpostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\iwriterpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\iwriterpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\writerpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\writerpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\followresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\followresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\writerpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\writerpostresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\createwriterpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\createwriterpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\updatewriterpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\updatewriterpostrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\updatecommentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\updatecommentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\commentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\commentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\createcommentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\createcommentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\updateprofilerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\updateprofilerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF567E4E-CEE9-4741-96AA-4A1067F81AE7}|StoryHub.Domain\\StoryHub.Domain.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.domain\\entities\\comments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF567E4E-CEE9-4741-96AA-4A1067F81AE7}|StoryHub.Domain\\StoryHub.Domain.csproj|solutionrelative:storyhub.domain\\entities\\comments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\dtos\\addurlrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\dtos\\addurlrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.application\\interfaces\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134EBABD-C50A-481F-98B3-9998A980974D}|StoryHub.Application\\StoryHub.Application.csproj|solutionrelative:storyhub.application\\interfaces\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF567E4E-CEE9-4741-96AA-4A1067F81AE7}|StoryHub.Domain\\StoryHub.Domain.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF567E4E-CEE9-4741-96AA-4A1067F81AE7}|StoryHub.Domain\\StoryHub.Domain.csproj|solutionrelative:storyhub.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.infrastructure\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26ED17F3-8F8F-4235-AD29-4075DFB08967}|StoryHub.Infrastructure\\StoryHub.Infrastructure.csproj|solutionrelative:storyhub.infrastructure\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|c:\\users\\akhil\\documents\\writing platform-project-main\\storyhub.api\\storyhub.api\\storyhub.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6524E839-AEFA-48A5-9352-071FE27C5F66}|StoryHub.API\\StoryHub.API.csproj|solutionrelative:storyhub.api\\storyhub.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "WriterPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\WriterPostRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\WriterPostRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\WriterPostRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\WriterPostRepository.cs",
+              "ViewState": "AgIAAD4CAAAAAAAAAAAAwFECAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T05:03:07.612Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "StoryHub.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\appsettings.Development.json",
+              "RelativeToolTip": "StoryHub.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-26T05:59:04.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\appsettings.json",
+              "RelativeDocumentMoniker": "StoryHub.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\appsettings.json",
+              "RelativeToolTip": "StoryHub.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-26T05:58:49.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConnectionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\ConnectionRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\ConnectionRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\ConnectionRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\ConnectionRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T05:12:14.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConnectionRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\ConnectionRequestRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\ConnectionRequestRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\ConnectionRequestRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\ConnectionRequestRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwF0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:21:58.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Program.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Program.cs",
+              "RelativeToolTip": "StoryHub.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T04:13:58.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "StoryHub.API\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T14:41:10.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T15:10:01.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MessageService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\MessageService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\MessageService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\MessageService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\MessageService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T15:03:56.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IMessageRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IMessageRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IMessageRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IMessageRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T14:45:59.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\MessageRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\MessageRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\MessageRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\MessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T14:46:45.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MessageResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\MessageResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\MessageResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\MessageResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\MessageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T14:44:17.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConnectionRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\ConnectionRequestService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\ConnectionRequestService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\ConnectionRequestService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\ConnectionRequestService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T04:57:11.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConnectionRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\ConnectionRequestController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\ConnectionRequestController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\ConnectionRequestController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\ConnectionRequestController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAwJQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T05:02:42.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IConnectionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IConnectionRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IConnectionRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IConnectionRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IConnectionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T05:11:56.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IConnectionRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IConnectionRequestRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IConnectionRequestRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IConnectionRequestRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IConnectionRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:14:41.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ConnectionRequestResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\ConnectionRequestResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\ConnectionRequestResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\ConnectionRequestResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\ConnectionRequestResponse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:11:46.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConnectionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Domain\\Entities\\ConnectionRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Domain\\Entities\\ConnectionRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Domain\\Entities\\ConnectionRequest.cs",
+              "RelativeToolTip": "StoryHub.Domain\\Entities\\ConnectionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:06:04.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FeedRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\FeedRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\FeedRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\FeedRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\FeedRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T04:20:50.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FeedService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\FeedService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\FeedService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\FeedService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\FeedService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T04:18:13.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IFeedRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IFeedRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IFeedRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IFeedRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IFeedRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T04:16:40.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FeedPostResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\FeedPostResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\FeedPostResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\FeedPostResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\FeedPostResponse.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T04:11:26.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FeedController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\FeedController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\FeedController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\FeedController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\FeedController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-24T04:22:08.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DirectorPostController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\DirectorPostController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\DirectorPostController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\DirectorPostController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\DirectorPostController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAwJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T09:36:54.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DirectorPostService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\DirectorPostService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\DirectorPostService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\DirectorPostService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\DirectorPostService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswDAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T09:32:52.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WriterPostController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\WriterPostController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\WriterPostController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\WriterPostController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\WriterPostController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T09:06:43.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IDirectorPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IDirectorPostRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IDirectorPostRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IDirectorPostRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IDirectorPostRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T09:16:04.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DirectorPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\DirectorPostRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\DirectorPostRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\DirectorPostRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\DirectorPostRepository.cs",
+              "ViewState": "AgIAAF0BAAAAAAAAAAAqwAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T09:22:24.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DirectorPostResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\DirectorPostResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\DirectorPostResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\DirectorPostResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\DirectorPostResponse.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T09:10:27.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAswG0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:43:39.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateDirectorPostRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateDirectorPostRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\CreateDirectorPostRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateDirectorPostRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\CreateDirectorPostRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T09:07:38.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProducerPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\ProducerPostRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\ProducerPostRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\ProducerPostRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\ProducerPostRepository.cs",
+              "ViewState": "AgIAAIwBAAAAAAAAAAAAwJ8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T10:35:27.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IProducerPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IProducerPostRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IProducerPostRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IProducerPostRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IProducerPostRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T10:24:37.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProducerPostService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\ProducerPostService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\ProducerPostService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\ProducerPostService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\ProducerPostService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T10:51:18.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProducerPostController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\ProducerPostController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\ProducerPostController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\ProducerPostController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\ProducerPostController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAwJkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T11:23:42.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProducerPostResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\ProducerPostResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\ProducerPostResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\ProducerPostResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\ProducerPostResponse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T09:53:05.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:38:32.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateProducerPostRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateProducerPostRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\CreateProducerPostRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateProducerPostRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\CreateProducerPostRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T09:50:18.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "StoryHub.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "StoryHub.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAowHQBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T06:02:06.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IWriterPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IWriterPostRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IWriterPostRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IWriterPostRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IWriterPostRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T04:37:06.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WriterPostService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\WriterPostService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\WriterPostService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\WriterPostService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\WriterPostService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAuwGUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T06:26:19.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAJwBAAAAAAAAAAAAwKgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T04:44:26.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T15:22:40.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FollowResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\FollowResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\FollowResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\FollowResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\FollowResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T11:25:51.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CreateWriterPostRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateWriterPostRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\CreateWriterPostRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateWriterPostRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\CreateWriterPostRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T04:33:49.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "WriterPostResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\WriterPostResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\WriterPostResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\WriterPostResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\WriterPostResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T09:09:43.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UpdateWriterPostRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\UpdateWriterPostRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\UpdateWriterPostRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\UpdateWriterPostRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\UpdateWriterPostRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T04:16:27.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UpdateCommentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\UpdateCommentRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\UpdateCommentRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\UpdateCommentRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\UpdateCommentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T05:35:25.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CommentResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CommentResponse.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\CommentResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CommentResponse.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\CommentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T11:12:22.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CreateCommentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateCommentRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\CreateCommentRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\CreateCommentRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\CreateCommentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T11:10:12.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UpdateProfileRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\UpdateProfileRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\UpdateProfileRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\UpdateProfileRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\UpdateProfileRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T09:13:57.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Comments.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Domain\\Entities\\Comments.cs",
+              "RelativeDocumentMoniker": "StoryHub.Domain\\Entities\\Comments.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Domain\\Entities\\Comments.cs",
+              "RelativeToolTip": "StoryHub.Domain\\Entities\\Comments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T04:40:27.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AddUrlRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\AddUrlRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\AddUrlRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\AddUrlRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\AddUrlRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T10:08:35.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "StoryHub.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:41:30.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IJwtService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Interfaces\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Interfaces\\IJwtService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Interfaces\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T04:00:25.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "StoryHub.Application\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Application\\Services\\JwtService.cs",
+              "RelativeToolTip": "StoryHub.Application\\Services\\JwtService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T04:02:26.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "StoryHub.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "StoryHub.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T15:11:03.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "StoryHub.API.http",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\StoryHub.API.http",
+              "RelativeDocumentMoniker": "StoryHub.API\\StoryHub.API.http",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.API\\StoryHub.API.http",
+              "RelativeToolTip": "StoryHub.API\\StoryHub.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-09-08T11:31:00.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "StoryHub.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Documents\\Writing platform-Project-main\\StoryHub.API\\StoryHub.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "RelativeToolTip": "StoryHub.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T15:11:52.851Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
